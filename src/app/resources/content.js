@@ -378,7 +378,7 @@ const about = {
       {
         name: "Order Series",
         role: "Writer",
-        description: "Essays I revise as I gather data from my own experiments in hair and pharmacology.",
+        description: "Essays I revise as I gather data from my own nootropics and pharmacology experiments.",
         status: "Active",
         link: "/order-series",
       },
@@ -525,7 +525,7 @@ const resources = {
   resources: [
     {
       title: "Essays",
-      description: "Start with the Order Series on hair, training and pharmacology.",
+      description: "Start with the Order Series on nootropics, training and pharmacology.",
       imageSrc: "/images/resources/essays.png",
       link: "/order-series"
     },
@@ -587,7 +587,7 @@ const consoleData = {
     { label: "STATUS", value: "ONLINE" },
   ],
   nowLog: [
-    { date: "2026-12", entry: "Order Series — revising the hair and pharmacology essays with my latest observations." },
+    { date: "2026-12", entry: "Order Series — updating my essays with what I’ve observed in my nootropics and pharmacology experiments." },
     { date: "2026-12", entry: "Career — moving from marketing operations at 2X to AI development at Effin." },
     { date: "2026-12", entry: "ACCA — studying for my exams." },
     { date: "2026-12", entry: "Bodybuilding — training for a possible June 2027 competition." },
@@ -596,7 +596,7 @@ const consoleData = {
   statusLog: [
     {
       date: "2026-12",
-      entry: "The Order Series is where I keep my experiments in one place. I’m working through my hair and pharmacology data, documenting what I observed and revising the essays as I learn more.",
+      entry: "The Order Series is where I keep my experiments in one place. I’m reviewing the data from my nootropics and pharmacology experiments and revising the essays as I learn more.",
       link: "/order-series",
     },
     { date: "2026-12", entry: "I’m transitioning from marketing operations at 2X to an AI developer role at Effin, an e-commerce company." },

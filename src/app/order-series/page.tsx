@@ -3,18 +3,18 @@ import styles from "./series.module.scss";
 
 export const metadata = {
   title: "The Order Series | Nadeem Ramli",
-  description: "A reading guide to my essays on hair, training and pharmacology, with notes on what I’m revisiting.",
+  description: "A reading guide to my essays on nootropics, training and pharmacology, with notes on what I’m revisiting.",
 };
 
 const archive = "https://essays.nadeemramli.com";
 const guide = archive + "/2.-Panduan-Ringkas/If-You're-So-Smart,-Why-Are-You-Not";
 const chapters = [
   {
-    title: "Hair",
-    description: "Start here. I wanted a way to tell whether anything was changing from one month to the next.",
+    title: "Nootropics",
+    description: "Start with how I think about cognitive performance, then read about the compounds I’m studying.",
     essays: [
-      ["What Actually Matters for Your Hair", "Attractive/Hair/Part-1.1---What-Actually-Matters-For-Your-Hair"],
-      ["How to Actually Track and Decide", "Attractive/Hair/Part-1.2---How-to-Actually-Track-and-Decide"],
+      ["The Cognitive Architecture", "Productive/Cognitive-Enhancement/Part-1.0---The-Cognitive-Architecture"],
+      ["Cognitive Performance Compounds", "Productive/Cognitive-Enhancement/Part-3.0---Cognitive-Performance-Compounds"],
     ],
   },
   {
@@ -42,7 +42,7 @@ export default function OrderSeries() {
         <h1>The Order Series</h1>
         <p>I write these essays to make sense of what I’m testing. I keep track of what I expected, what I observed and what I’d change next time.</p>
         <p><strong>17 December 2026 · In revision</strong><br />
-          I’m comparing my hair and pharmacology essays with my own records. The links below open the published versions.
+          I’m revisiting these essays as I review my nootropics and pharmacology experiments. The links below open the published versions.
         </p>
       </header>
       {chapters.map(({ title, description, essays }) => (
