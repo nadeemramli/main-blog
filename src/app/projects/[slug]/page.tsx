@@ -137,7 +137,7 @@ export default async function Project({ params }: ProjectsParams) {
       />
 
       <div className={styles.head}>
-        <div className={styles.eyebrow}>{nodeId} — CASE STUDY</div>
+        <div className={styles.eyebrow}>{nodeId} — PROJECT</div>
         <h1 className={styles.title}>{post.metadata.title}</h1>
         <Key href="/projects" className={styles.backKey}>
           ← Device Rack
@@ -146,7 +146,7 @@ export default async function Project({ params }: ProjectsParams) {
 
       {/* The project's device (design.md §6.4 screen-saver rule). */}
       <Reveal>
-        <section data-rail="CASE STUDY">
+        <section data-rail="PROJECT">
           <Panel
             as="div"
             padding="lg"

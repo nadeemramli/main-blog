@@ -307,3 +307,26 @@
     line-height: 34px;
   }
 }
+
+@media (max-width: 768px) {
+  .strip .lcdChip, .navIcon {
+    display: none;
+  }
+
+  .navLabel {
+    display: block;
+  }
+
+  .track {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .track .navKey {
+    width: auto;
+    height: 36px;
+    font-size: 11px;
+    letter-spacing: 0;
+    padding: 0 7px;
+  }
+}

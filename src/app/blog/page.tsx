@@ -57,10 +57,10 @@ export default function BlogPage() {
         <Reveal>
         <div>
           <Screen nodeId="NODE-PUB.00" status="off" className={styles.emptyScreen}>
-            <div className={styles.emptyReadout}>NO TRANSMISSIONS YET</div>
+            <div className={styles.emptyReadout}>ESSAYS</div>
           </Screen>
           <p className={styles.emptyInk}>
-            Long-form case studies and build logs land here.
+            <Key href="/order-series">Read the Order Series →</Key>
           </p>
         </div>
         </Reveal>

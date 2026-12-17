@@ -2,6 +2,7 @@ import {
   BootIn,
   Gauge,
   Led,
+  Key,
   MicroLcd,
   Panel,
   Reveal,
@@ -50,6 +51,14 @@ export default function NowPage() {
           <MicroLcd label="UPDATED">{consoleData.updated}</MicroLcd>
         </div>
         <p className={styles.description}>{now.description}</p>
+        <Panel className={styles.latest}>
+          <h2>Latest change · <time dateTime={consoleData.updated}>{consoleData.updated}</time></h2>
+          <p className={styles.description}>
+            I’ve retired DayLog, Dealn and Mapping of Metrics. I now use Direct to manage
+            production work and ProperBooky to keep track of my reading.
+          </p>
+          <Key href="/projects">See the tools I use →</Key>
+        </Panel>
       </section>
 
       {/* Status shell: gauge mirrors the hero (one value, two instruments). */}
@@ -81,8 +90,6 @@ export default function NowPage() {
                       {"link" in line && line.link ? (
                         <a
                           href={line.link}
-                          target="_blank"
-                          rel="noopener noreferrer"
                           className={styles.logLink}
                         >
                           {line.entry}

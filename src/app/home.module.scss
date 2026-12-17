@@ -244,6 +244,8 @@
     grid-template-columns: 1fr;
   }
 
+  .gaugeModule,
+  .shippingStrip,
   .heroDivider {
     display: none;
   }
@@ -290,5 +292,23 @@
 @keyframes typeIn {
   to {
     clip-path: inset(0 0 0 0);
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: var(--console-gap);
+}
+
+@media (max-width: 600px) {
+  .actions {
+    display: grid;
+  }
+
+  .page {
+    padding-top: 12px;
+    gap: 36px;
   }
 }

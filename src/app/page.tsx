@@ -93,6 +93,10 @@ export default function Home() {
           </div>
         </Panel>
         <p className={styles.subline}>{home.subline}</p>
+        <div className={styles.actions}>
+          <Key variant="primary" href="/order-series">Read the Order Series</Key>
+          <Key href="/now">What I’m doing now</Key>
+        </div>
       </section>
 
       {/* What I'm Working On Now — log module (design.md §6.1). */}
@@ -155,7 +159,7 @@ export default function Home() {
                 href={`/projects/${featured.slug}`}
                 className={styles.featuredKey}
               >
-                Read Case Study →
+                View project →
               </Key>
             </div>
           </TiltPanel>

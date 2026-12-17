@@ -35,11 +35,11 @@ export function ResourceCard({
         <p className={styles.oneLiner}>{description}</p>
         <Key
           href={link}
-          target="_blank"
+          target={link.startsWith("/") ? undefined : "_blank"}
           rel="noopener noreferrer"
           className={styles.visitKey}
         >
-          Visit Site
+          {link === "/order-series" ? "Read essays" : "Visit site"}
         </Key>
       </div>
     </TiltPanel>
