@@ -64,7 +64,7 @@ export default function Home() {
             <span className={styles.heroDivider} aria-hidden="true" />
             <HeroScreen
               name={person.name}
-              roleLine="GROWTH MARKETER · INDIE BUILDER · SYSTEMS THINKER"
+              roleLine="GROWTH MARKETING → AI DEVELOPMENT"
               timeZone={person.location}
               stats={consoleData.stats}
             />

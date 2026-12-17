@@ -6,7 +6,7 @@ const person = {
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Growth Marketer. Indie Builder. Systems Thinker.",
+  role: "Growth marketer transitioning to AI development.",
   avatar: "/images/avatar.jpg",
   location: "Asia/Kuala_Lumpur", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   languages: ["English", "Bahasa Melayu"], // optional: Leave the array empty if you don't want to display languages
@@ -71,12 +71,12 @@ const projects = {
 const home = {
   label: "Home",
   title: `${person.name}'s Index`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
+  description: `Nadeem Ramli’s current work, experiments, essays, and projects.`,
   headline: <>A Marketer and a Product Developer</>,
   subline: (
     <>
-      I build useful digital products. Currently writing the{" "}
-      <a href="https://essays.nadeemramli.com" target="_blank" rel="noopener noreferrer">Order Series</a>.
+      In the{" "}
+      <a href="https://essays.nadeemramli.com" target="_blank" rel="noopener noreferrer">Order Series</a>, I write about what I test. Right now I’m revisiting my essays on hair and pharmacology with data from my own experiments.
     </>
   ),
 };
@@ -98,7 +98,7 @@ const about = {
   },
   hero: {
     display: true,
-    title: "Growth Marketer. Indie Builder. Systems Thinker.",
+    title: "Growth marketer transitioning to AI development.",
     tagline: "I help ideas grow into real products through data, iteration, and meaningful user insights.",
     primaryCTA: [
       {
@@ -114,7 +114,7 @@ const about = {
     description: (
       <>
         <p>
-          I&apos;m a results-driven growth marketer with five years of experience
+          I&apos;m transitioning from marketing operations at 2X to AI development at Effin, an e-commerce company. I have five years of growth marketing experience
           across e-commerce, SaaS, healthcare, and agency consulting.
         </p>
         <p>
@@ -144,7 +144,7 @@ const about = {
     experiences: [
       {
         company: "2X",
-        timeframe: "Aug 2025 — Present",
+        timeframe: "Aug 2025 — Dec 2026",
         role: "Marketing Operations Specialist",
         location: "Hybrid",
         achievements: [
@@ -381,15 +381,9 @@ const about = {
     title: "Side Projects",
     projects: [
       {
-        name: "Consumer Wellness Brand",
-        role: "Builder",
-        description: "Building a consumer wellness brand with a partner.",
-        status: "In Development",
-      },
-      {
-        name: "Book Series",
+        name: "Order Series",
         role: "Writer",
-        description: "Writing the Order Series.",
+        description: "Essays I revise as I gather data from my own experiments in hair and pharmacology.",
         status: "Active",
         link: "https://essays.nadeemramli.com",
       },
@@ -575,7 +569,7 @@ const blog = {
 
 const now = {
   title: "🕒 What I'm Working On Now",
-  description: "Let people see where you are right now in your journey. Inspired by Derek Sivers' Now page. This makes it easy to contextualize your work as active, focused, and evolving.",
+  description: "I keep this page so I can come back and see where my attention is going. Here’s what I’m working on in December 2026.",
   
   // Section 1: Current Focus
   currentFocus: {
@@ -834,39 +828,28 @@ const consoleData = {
     { label: "LOCAL", value: null }, // null = rendered as the live clock
     { label: "STATUS", value: "ONLINE" },
   ],
-  // Newest first.
   nowLog: [
-    { date: "2026-06", entry: "ORDER SERIES — writing & polishing" },
-    { date: "2026-06", entry: "2X — marketing operations" },
-    { date: "2026-06", entry: "ACCA — exam prep" },
-    { date: "2026-06", entry: "WELLNESS BRAND — building with a partner" },
-    { date: "2026-06", entry: "FREEDOM FUND — compounding" },
+    { date: "2026-12", entry: "Order Series — revising the hair and pharmacology essays with my latest observations." },
+    { date: "2026-12", entry: "Career — moving from marketing operations at 2X to AI development at Effin." },
+    { date: "2026-12", entry: "ACCA — studying for my exams." },
+    { date: "2026-12", entry: "Bodybuilding — training for a possible June 2027 competition." },
   ],
-  // /now page (design.md §6.3) — manual freshness date: update whenever the
-  // status content changes. Reports content freshness, NOT deploy freshness.
-  updated: "2026-06-11",
-  // The /now status log — richer than the home now-log. Newest first.
+  updated: "2026-12-17",
   statusLog: [
-    { date: "2026-06", entry: "ORDER SERIES — writing & polishing" },
-    { date: "2026-06", entry: "2X — marketing operations" },
-    { date: "2026-06", entry: "ACCA — exam prep" },
     {
-      date: "2026-06",
-      entry: "28 FFMI — physique goal",
+      date: "2026-12",
+      entry: "The Order Series is where I keep my experiments in one place. I’m working through my hair and pharmacology data, documenting what I observed and revising the essays as I learn more.",
       link: "https://essays.nadeemramli.com",
     },
-    { date: "2026-06", entry: "BUILDING WITH AI" },
-    { date: "2026-06", entry: "SIDE-HUSTLE INCOME — active" },
-    { date: "2026-06", entry: "FREEDOM FUND — compounding" },
+    { date: "2026-12", entry: "I’m transitioning from marketing operations at 2X to an AI developer role at Effin, an e-commerce company." },
+    { date: "2026-12", entry: "I’m studying for my ACCA exams." },
+    { date: "2026-12", entry: "I’m training for a bodybuilding competition in 2027, possibly in June. I’m documenting my training on YouTube and social media." },
   ],
-  // EQUITY layer readouts (design.md §5.10) — qualitative/factual values
-  // only; never invented proficiency scores.
   equity: [
-    // Qualitative by design — the paper count stays private.
-    { label: "ACCA", value: "IN PROGRESS" },
-    { label: "ORDER SERIES", value: null }, // null = computed from focus.gaugePercent
-    { label: "FREEDOM FUND", value: "COMPOUNDING" },
-    { label: "SIDE INCOME", value: "ACTIVE" },
+    { label: "ACCA", value: "STUDYING" },
+    { label: "ORDER SERIES", value: "REVISING" },
+    { label: "AI DEVELOPMENT", value: "TRANSITIONING" },
+    { label: "BODYBUILDING", value: "TRAINING" },
   ],
   // M–S; Saturday is ship day.
   shippingWeek: [
