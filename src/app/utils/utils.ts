@@ -11,7 +11,7 @@ type Team = {
 
 // Project lifecycle state, rendered as the LED/badge status language on the
 // Projects "device rack" (design.md §5.9, §6.4).
-type ProjectStatus = "live" | "in-development" | "prototype" | "archived";
+type ProjectStatus = "live" | "in-development" | "prototype" | "archived" | "planning";
 
 type Metadata = {
   title: string;

@@ -8,7 +8,6 @@ import {
   Screen,
   Screws,
 } from "@/components/console";
-import AttributeConsole from "@/components/now/AttributeConsole";
 import { baseURL } from "@/app/resources";
 import { now, consoleData } from "@/app/resources/content";
 
@@ -106,13 +105,6 @@ export default function NowPage() {
       </section>
       </Reveal>
 
-      {/* Attribute Console (design.md §5.10). */}
-      <Reveal>
-      <section data-rail="ATTRIBUTES">
-        <div className={styles.eyebrow}>SEC.02 — ATTRIBUTE CONSOLE</div>
-        <AttributeConsole />
-      </section>
-      </Reveal>
     </div>
   );
 }
