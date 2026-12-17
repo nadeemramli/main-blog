@@ -161,7 +161,7 @@ const about = {
         role: "Product Manager",
         badge: "Indie",
         achievements: [
-          <>Building DayLog and the Mapping of Metrics dashboard.</>,
+          <>Built DayLog and Mapping of Metrics. Both projects are now retired.</>,
         ],
         images: [
           {
@@ -388,10 +388,10 @@ const about = {
         link: "https://essays.nadeemramli.com",
       },
       {
-        name: "Metrics Management Dashboard",
+        name: "Mapping of Metrics",
         role: "Product Developer",
         description: "Auto-reporting dashboard for performance marketers",
-        status: "Prototype",
+        status: "Retired",
       },
     ]
   },
@@ -571,243 +571,6 @@ const now = {
   title: "🕒 What I'm Working On Now",
   description: "I keep this page so I can come back and see where my attention is going. Here’s what I’m working on in December 2026.",
   
-  // Section 1: Current Focus
-  currentFocus: {
-    display: true,
-    title: "Current Focus",
-    essay: "Right now, I'm in a phase of deliberate skill building and product development. After years of working in growth marketing, I've realized that sustainable success comes from building deep, interconnected capabilities rather than just tactical execution. I'm currently balancing three major initiatives while systematically developing my foundational skills across multiple layers of expertise.",
-    items: [
-      "Building Dealn, getting the MVP done so we can get those trials and feedback",
-      "Working on my YouTube Channel",
-      "Prototyping a Metrics Management dashboard for Performance Marketer, Auto-reporting, easier growth forecasting."
-    ]
-  },
-
-  // Section 2: Meta Layer
-  metaLayer: {
-    display: true,
-    title: "Meta - How I Learn & Evolve",
-    description: "The philosophical foundation that governs my approach to growth and learning.",
-    approach: "I believe in compound learning - where each skill amplifies the others. My meta-approach focuses on building learning systems rather than just acquiring knowledge. I treat my development like a product, with deliberate experimentation, feedback loops, and systematic iteration.",
-    skills: [
-      {
-        name: "Learning Systems",
-        mastered: 7,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "Self-Reflection",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "Adaptability",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "Pattern Recognition",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Feedback Integration",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      }
-    ]
-  },
-
-  // Section 3: Fundamental Layer
-  fundamentalLayer: {
-    display: true,
-    title: "Fundamental - Timeless Disciplines",
-    description: "Core knowledge areas that shape worldview and thinking patterns.",
-    approach: "I focus on building strong fundamentals because they compound over time and transfer across domains. Each cluster reinforces the others - mental reasoning informs decision theory, which guides quantitative analysis, which shapes systems thinking.",
-    clusters: [
-      {
-        name: "Mental Reasoning",
-        mastered: 0, // calculated from fields
-        developing: 0, // calculated from fields
-        maxValue: 10,
-        fields: [
-          { name: "Psychology", mastered: 6, developing: 8, maxValue: 10 },
-          { name: "Language", mastered: 7, developing: 8, maxValue: 10 },
-          { name: "Philosophy", mastered: 4, developing: 6, maxValue: 10 },
-          { name: "Values", mastered: 8, developing: 9, maxValue: 10 },
-          { name: "Persuasion", mastered: 7, developing: 8, maxValue: 10 }
-        ]
-      },
-      {
-        name: "Quantitative Reasoning",
-        mastered: 0,
-        developing: 0,
-        maxValue: 10,
-        fields: [
-          { name: "Economics (Micro)", mastered: 6, developing: 7, maxValue: 10 },
-          { name: "Economics (Macro)", mastered: 5, developing: 7, maxValue: 10 },
-          { name: "Accounting", mastered: 4, developing: 6, maxValue: 10 },
-          { name: "Statistics", mastered: 7, developing: 8, maxValue: 10 },
-          { name: "Math", mastered: 6, developing: 7, maxValue: 10 },
-          { name: "Analytics", mastered: 8, developing: 9, maxValue: 10 }
-        ]
-      },
-      {
-        name: "Systems & Tech",
-        mastered: 0,
-        developing: 0,
-        maxValue: 10,
-        fields: [
-          { name: "Systems Engineering", mastered: 5, developing: 7, maxValue: 10 },
-          { name: "Project Management", mastered: 7, developing: 8, maxValue: 10 },
-          { name: "Mechatronics", mastered: 3, developing: 5, maxValue: 10 },
-          { name: "LLMs", mastered: 6, developing: 8, maxValue: 10 },
-          { name: "Software Architecture", mastered: 5, developing: 7, maxValue: 10 }
-        ]
-      },
-      {
-        name: "Epistemology",
-        mastered: 0,
-        developing: 0,
-        maxValue: 10,
-        fields: [
-          { name: "Mental Models", mastered: 8, developing: 9, maxValue: 10 },
-          { name: "Sensemaking", mastered: 7, developing: 8, maxValue: 10 },
-          { name: "Critical Thinking", mastered: 8, developing: 9, maxValue: 10 },
-          { name: "Truth Filters", mastered: 6, developing: 8, maxValue: 10 },
-          { name: "Information Processing", mastered: 7, developing: 8, maxValue: 10 }
-        ]
-      },
-      {
-        name: "Decision Theory",
-        mastered: 0,
-        developing: 0,
-        maxValue: 10,
-        fields: [
-          { name: "Game Theory", mastered: 5, developing: 7, maxValue: 10 },
-          { name: "Finance", mastered: 6, developing: 7, maxValue: 10 },
-          { name: "Constraint Management", mastered: 7, developing: 8, maxValue: 10 },
-          { name: "Prioritization", mastered: 8, developing: 9, maxValue: 10 },
-          { name: "Risk Assessment", mastered: 6, developing: 8, maxValue: 10 }
-        ]
-      }
-    ]
-  },
-
-  // Section 4: Strategic Layer
-  strategicalLayer: {
-    display: true,
-    title: "Strategic - Applied Synthesis",
-    description: "Mental maps and frameworks for decision-making across different domains.",
-    approach: "Strategy is where theory meets reality. I develop frameworks that help me navigate complex decisions by synthesizing fundamental knowledge into actionable mental maps. Each strategic skill represents a different lens for analyzing problems.",
-    skills: [
-      {
-        name: "Market Analysis",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "Product Strategy",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Growth Strategy",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "Business Model Design",
-        mastered: 6,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Competitive Positioning",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Resource Allocation",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Ecosystem Thinking",
-        mastered: 6,
-        developing: 8,
-        maxValue: 10
-      }
-    ]
-  },
-
-  // Section 5: Tactical Layer
-  tacticalLayer: {
-    display: true,
-    title: "Tactical - Execution Systems",
-    description: "Tools, channels, and systems that bring strategy to life through execution.",
-    approach: "Tactics without strategy are chaos, but strategy without tactics is just wishful thinking. I focus on building execution systems that can adapt as strategies evolve. The key is creating repeatable processes that consistently deliver results.",
-    skills: [
-      {
-        name: "Performance Marketing",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "Analytics Implementation",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "Content Systems",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Marketing Automation",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "A/B Testing",
-        mastered: 8,
-        developing: 9,
-        maxValue: 10
-      },
-      {
-        name: "CRO Implementation",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Tool Integration",
-        mastered: 6,
-        developing: 8,
-        maxValue: 10
-      },
-      {
-        name: "Process Optimization",
-        mastered: 7,
-        developing: 8,
-        maxValue: 10
-      }
-    ]
-  }
 };
 
 // Operator Console data (design.md §6.1, §6.3) — feeds the home hero console
@@ -844,12 +607,6 @@ const consoleData = {
     { date: "2026-12", entry: "I’m transitioning from marketing operations at 2X to an AI developer role at Effin, an e-commerce company." },
     { date: "2026-12", entry: "I’m studying for my ACCA exams." },
     { date: "2026-12", entry: "I’m training for a bodybuilding competition in 2027, possibly in June. I’m documenting my training on YouTube and social media." },
-  ],
-  equity: [
-    { label: "ACCA", value: "STUDYING" },
-    { label: "ORDER SERIES", value: "REVISING" },
-    { label: "AI DEVELOPMENT", value: "TRANSITIONING" },
-    { label: "BODYBUILDING", value: "TRAINING" },
   ],
   // M–S; Saturday is ship day.
   shippingWeek: [

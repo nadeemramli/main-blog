@@ -11,7 +11,7 @@ import {
 
 import styles from "./ProjectCard.module.scss";
 
-export type ProjectStatus = "live" | "in-development" | "prototype" | "archived";
+export type ProjectStatus = "live" | "in-development" | "prototype" | "archived" | "planning";
 
 export interface ProjectCardProps {
   slug: string;
@@ -29,13 +29,15 @@ export const SCREEN_STATUS: Record<ProjectStatus, ScreenStatus> = {
   "in-development": "sync",
   prototype: "idle",
   archived: "off",
+  planning: "idle",
 };
 
 export const BADGE: Record<ProjectStatus, { led?: LedColor; label: string }> = {
   live: { led: "mint", label: "Live" },
   "in-development": { led: "red", label: "In Development" },
   prototype: { led: "amber", label: "Prototype" },
-  archived: { label: "Archived" },
+  archived: { label: "Retired" },
+  planning: { led: "amber", label: "Planning" },
 };
 
 export const ProjectCard = ({

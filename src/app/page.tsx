@@ -41,7 +41,7 @@ export async function generateMetadata() {
   };
 }
 
-const FEATURED_SLUG = "building-daylog";
+const FEATURED_SLUG = "learning-with-mermaid-chart";
 
 export default function Home() {
   const featured = getPosts(["src", "app", "projects", "projects"]).find(
@@ -130,7 +130,7 @@ export default function Home() {
         <section data-rail="FEATURED">
           <div className={styles.eyebrow}>SEC.02 — FEATURED PROJECT</div>
           <TiltPanel as="div" padding="lg" interactive className={styles.featured}>
-            <Screen nodeId="NODE-PRJ.01" status="live">
+            <Screen nodeId="FEATURED" status="live">
               {featured.metadata.images[0] && (
                 <img
                   src={featured.metadata.images[0]}
