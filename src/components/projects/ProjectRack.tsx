@@ -16,7 +16,7 @@ const sections = ["Tools I use", "What I’m building", "Websites", "Planning", 
 function sectionFor(project: ProjectCardProps) {
   switch (project.status) {
     case "live":
-      return ["teroka-digital", "teroka-by-helios"].includes(project.slug)
+      return ["teroka-digital", "teroka-by-helios", "teroka-projects"].includes(project.slug)
         ? "Websites"
         : "Tools I use";
     case "archived":
