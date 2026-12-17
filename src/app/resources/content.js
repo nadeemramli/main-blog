@@ -64,7 +64,7 @@ const social = [
 
 const projects = {
   title: "Projects",
-  description: "A collection of projects and experiments I've worked on.",
+  description: "I use Direct to manage production, ProperBooky for reading, Pernance for finances and Mermaid charts for ACCA study.",
   label: "Projects"
 };
 
@@ -73,12 +73,7 @@ const home = {
   title: `${person.name}'s Index`,
   description: `Nadeem Ramli’s current work, experiments, essays, and projects.`,
   headline: <>A Marketer and a Product Developer</>,
-  subline: (
-    <>
-      In the{" "}
-      <a href="https://essays.nadeemramli.com" target="_blank" rel="noopener noreferrer">Order Series</a>, I write about what I test. Right now I’m revisiting my essays on hair and pharmacology with data from my own experiments.
-    </>
-  ),
+  subline: "I build tools for things I’m trying to understand, and I write down what I learn.",
 };
 
 const about = {
@@ -385,7 +380,7 @@ const about = {
         role: "Writer",
         description: "Essays I revise as I gather data from my own experiments in hair and pharmacology.",
         status: "Active",
-        link: "https://essays.nadeemramli.com",
+        link: "/order-series",
       },
       {
         name: "Mapping of Metrics",
@@ -530,9 +525,9 @@ const resources = {
   resources: [
     {
       title: "Essays",
-      description: "My digital garden, which is a collection of my essays on various topics.",
+      description: "Start with the Order Series on hair, training and pharmacology.",
       imageSrc: "/images/resources/essays.png",
-      link: "https://essays.nadeemramli.com"
+      link: "/order-series"
     },
     {
       title: "Digital Library",
@@ -548,7 +543,7 @@ const resources = {
     },
     {
       title: "Projects",
-      description: "A collection of projects and experiments I've worked on.",
+      description: "I use Direct to manage production, ProperBooky for reading, Pernance for finances and Mermaid charts for ACCA study.",
       imageSrc: "/images/resources/projects.png",
       link: "https://projects.nadeemramli.com"
     },
@@ -569,7 +564,7 @@ const blog = {
 
 const now = {
   title: "🕒 What I'm Working On Now",
-  description: "I keep this page so I can come back and see where my attention is going. Here’s what I’m working on in December 2026.",
+  description: "I’m revisiting the Order Series while I move into AI development, study for ACCA and train for a bodybuilding competition.",
   
 };
 
@@ -602,11 +597,11 @@ const consoleData = {
     {
       date: "2026-12",
       entry: "The Order Series is where I keep my experiments in one place. I’m working through my hair and pharmacology data, documenting what I observed and revising the essays as I learn more.",
-      link: "https://essays.nadeemramli.com",
+      link: "/order-series",
     },
     { date: "2026-12", entry: "I’m transitioning from marketing operations at 2X to an AI developer role at Effin, an e-commerce company." },
-    { date: "2026-12", entry: "I’m studying for my ACCA exams." },
-    { date: "2026-12", entry: "I’m training for a bodybuilding competition in 2027, possibly in June. I’m documenting my training on YouTube and social media." },
+    { date: "2026-12", entry: "I use Learning with Mermaid Chart to trace how accounting systems fit together while studying for ACCA.", link: "/projects/learning-with-mermaid-chart" },
+    { date: "2026-12", entry: "I’m training for a bodybuilding competition in 2027, possibly in June. I’m building Progress Ledger to review each training phase and sharing my progress on YouTube and social media.", link: "/projects/progress-ledger" },
   ],
   // M–S; Saturday is ship day.
   shippingWeek: [

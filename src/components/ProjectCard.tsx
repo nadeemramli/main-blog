@@ -75,7 +75,7 @@ export const ProjectCard = ({
         <h3 className={styles.name}>{title}</h3>
         <p className={styles.summary}>{summary}</p>
         <div className={styles.actions}>
-          <Key href={`/projects/${slug}`}>Read Case Study →</Key>
+          <Key href={`/projects/${slug}`}>View project →</Key>
           <Badge led={badge.led}>{badge.label}</Badge>
         </div>
       </div>

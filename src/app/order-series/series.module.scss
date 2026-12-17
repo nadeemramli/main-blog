@@ -1,0 +1,41 @@
+.page {
+  width: 100%;
+  max-width: 760px;
+  display: grid;
+  gap: var(--console-panel-padding);
+  padding-top: 32px;
+  font-family: var(--console-font-sans);
+  color: var(--console-text-primary);
+
+  h1, h2 {
+    margin: 0;
+    line-height: var(--console-lh-tight);
+  }
+
+  h1 {
+    font-size: var(--console-fs-display-lg);
+    letter-spacing: var(--console-track-display);
+  }
+
+  p {
+    margin: 14px 0;
+    max-width: 62ch;
+    color: var(--console-text-secondary);
+    line-height: var(--console-lh-body);
+  }
+}
+
+.page a.essay {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--console-border);
+  color: var(--console-text-primary);
+  padding: 14px 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}

@@ -72,6 +72,9 @@ export default function HeroScreen({
             ▮
           </span>
         </div>
+        <p className={styles.update}>
+          I’m revising the Order Series with observations from my hair and pharmacology experiments.
+        </p>
         <div className={`${styles.statsGrid} ${styles.line}`} style={lineDelay(3)}>
           {stats.map((stat) => (
             <div key={stat.label} className={styles.stat}>

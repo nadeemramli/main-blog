@@ -79,10 +79,10 @@ const NAV_ITEMS: NavItem[] = [
     match: (p) => p.startsWith("/projects"),
   },
   {
-    href: "/blog",
+    href: "/order-series",
     icon: "clipboard",
-    label: "Blog",
-    match: (p) => p.startsWith("/blog"),
+    label: "Essays",
+    match: (p) => p === "/order-series" || p.startsWith("/blog"),
   },
   {
     href: "/resources",
@@ -124,6 +124,7 @@ export const Header = () => {
                 <Key
                   key={item.href}
                   href={item.href}
+                  aria-label={item.label}
                   pressed={active}
                   magnetic={false}
                   aria-current={active ? "page" : undefined}

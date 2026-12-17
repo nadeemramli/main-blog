@@ -31,3 +31,10 @@
   color: var(--console-text-tertiary);
   padding: var(--console-panel-padding) 0;
 }
+
+.heading {
+  margin: 0 0 var(--console-gap);
+  font-family: var(--console-font-sans);
+  font-size: var(--console-fs-heading-md);
+  color: var(--console-text-primary);
+}

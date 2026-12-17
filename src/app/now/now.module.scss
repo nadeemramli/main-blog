@@ -55,6 +55,10 @@
 @media (max-width: 1024px) {
   .statusGrid {
     grid-template-columns: 1fr;
+
+    > :first-child {
+      display: none;
+    }
   }
 }
 
@@ -133,5 +137,18 @@
 @keyframes typeIn {
   to {
     clip-path: inset(0 0 0 0);
+  }
+}
+
+.latest {
+  margin-top: var(--console-panel-padding);
+
+  h2 {
+    margin: 0;
+    font-size: var(--console-fs-heading-md);
+  }
+
+  p {
+    margin-bottom: var(--console-gap);
   }
 }

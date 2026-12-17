@@ -7,6 +7,7 @@ const routes = {
   "/resources": true,
   "/now": true,
   "/blog": true,
+  "/order-series": true,
 };
 
 // Static export has no server auth. The old entry protected a slug that

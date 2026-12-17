@@ -21,7 +21,7 @@ export const Footer = () => {
             {/* The page's one mint key (design.md §9). */}
             <Key
               variant="primary"
-              href="https://essays.nadeemramli.com"
+              href="/order-series"
               className={styles.essaysKey}
             >
               Read the Essays
